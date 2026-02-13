@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "66043232747",
+    "project_id": "savter-93a88",
+    "storage_bucket": "savter-93a88.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:66043232747:android:0b433c15ae9941c3a519ae",
+        "android_client_info": {
+          "package_name": "com.savter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "66043232747-nl9cei1m83hge7s3dl75l2kvn6oequtg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.savter",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "66043232747-pdf86hli0nopll6ivbb9ko41dgcsslaf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0RWsPs8miJTNXDvsFAKlR21zjl0qgr2g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "66043232747-pdf86hli0nopll6ivbb9ko41dgcsslaf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "66043232747-27esoii34egs42jt6veii9e30n318pdj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.syvter",
+                "app_store_id": "6479172516"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,33 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon">
+<g id="Oval">
+<circle id="Oval_2" cx="20" cy="20" r="20" fill="url(#paint0_linear_1594_8730)"/>
+<mask id="mask0_1594_8730" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+<circle id="Oval_3" cx="20" cy="20" r="20" fill="white"/>
+</mask>
+<g mask="url(#mask0_1594_8730)">
+<rect id="Rectangle" opacity="0.08" x="-5" y="24" width="24" height="24" rx="1.66667" stroke="white" stroke-width="5"/>
+<circle id="Oval_4" opacity="0.08" cx="34" cy="7" r="12" stroke="white" stroke-width="5"/>
+<g id="Group">
+<circle id="Oval_5" cx="20" cy="20" r="11" fill="white"/>
+<path id="Path" d="M20 22.25V22.25C20 21.1958 20.6013 20.2459 21.4253 19.5884C22.1994 18.9708 23 18.1151 23 17.2184C23 15.4826 21.7543 14.25 20 14.25C18.2457 14.25 17 15.4826 17 17.2184" stroke="url(#paint1_linear_1594_8730)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle id="Oval_6" cx="20" cy="25.5" r="1.25" fill="url(#paint2_linear_1594_8730)"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1594_8730" x1="-20" y1="20" x2="20" y2="60" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF8411"/>
+<stop offset="1" stop-color="#FFA24B"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1594_8730" x1="14" y1="18.25" x2="21.68" y2="24.01" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF8411"/>
+<stop offset="1" stop-color="#FFA24B"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1594_8730" x1="17.5" y1="25.5" x2="20" y2="28" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF8411"/>
+<stop offset="1" stop-color="#FFA24B"/>
+</linearGradient>
+</defs>
+</svg>

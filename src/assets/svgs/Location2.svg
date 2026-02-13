@@ -1,0 +1,17 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="20" cy="20" r="20" fill="url(#paint0_linear_1592_12706)"/>
+<mask id="mask0_1592_12706" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+<circle cx="20" cy="20" r="20" fill="white"/>
+</mask>
+<g mask="url(#mask0_1592_12706)">
+<rect opacity="0.08" x="-5" y="24" width="24" height="24" rx="1.66667" stroke="white" stroke-width="5"/>
+<circle opacity="0.08" cx="34" cy="7" r="12" stroke="white" stroke-width="5"/>
+</g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M20 30C23.375 30 29 23.7981 29 18.8889C29 13.9797 24.9706 10 20 10C15.0294 10 11 13.9797 11 18.8889C11 23.7981 16.625 30 20 30ZM20 22C21.6569 22 23 20.6569 23 19C23 17.3431 21.6569 16 20 16C18.3431 16 17 17.3431 17 19C17 20.6569 18.3431 22 20 22Z" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_1592_12706" x1="-20" y1="20" x2="20" y2="60" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF8411"/>
+<stop offset="1" stop-color="#FFA24B"/>
+</linearGradient>
+</defs>
+</svg>

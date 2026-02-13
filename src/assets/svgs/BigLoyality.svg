@@ -1,0 +1,17 @@
+<svg width="95" height="95" viewBox="0 0 95 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Huge-icon/interface/outline/diamond" filter="url(#filter0_d_297_9385)">
+<path id="Vector 474" d="M55.9165 11.875H67.0999C69.504 11.875 71.7934 12.916 73.3906 14.7356L84.9572 27.9122C87.6415 30.9701 87.8012 35.528 85.3377 38.7709L54.1711 79.7986C50.8019 84.2338 44.1977 84.2338 40.8286 79.7986L9.66194 38.7709C7.19848 35.528 7.35822 30.9701 10.0425 27.9122L21.6091 14.7356C23.2063 12.916 25.4957 11.875 27.8998 11.875H40.0183M55.9165 11.875L64.3332 33.1821M55.9165 11.875H40.0183M64.3332 33.1821H85.3749M64.3332 33.1821L47.4998 82.1885L30.6665 33.1821M64.3332 33.1821H30.6665M40.0183 11.875L30.6665 33.1821M9.62477 33.1821H30.6665" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_d_297_9385" x="-4" y="0" width="103" height="103" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_297_9385"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_297_9385" result="shape"/>
+</filter>
+</defs>
+</svg>

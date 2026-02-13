@@ -1,0 +1,21 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/PingAR+LT-Heavy.otf",
+      "sha1": "214847766e8a319285934f523c67ce7eef24d214"
+    },
+    {
+      "path": "src/assets/fonts/PingAR+LT-Light.otf",
+      "sha1": "ba3cd49d1f053314b882b1df3716d26695988236"
+    },
+    {
+      "path": "src/assets/fonts/PingAR+LT-Medium.otf",
+      "sha1": "c7ea90d5dae3ebe30edf52b9469b68fe77b70a35"
+    },
+    {
+      "path": "src/assets/fonts/PingAR+LT-Regular.otf",
+      "sha1": "da05633a83e8df4210fc36d535ef87839767c4cd"
+    }
+  ]
+}

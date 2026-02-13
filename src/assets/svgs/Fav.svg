@@ -1,0 +1,17 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="20" cy="20" r="20" fill="url(#paint0_linear_1856_14329)"/>
+<mask id="mask0_1856_14329" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+<circle cx="20" cy="20" r="20" fill="white"/>
+</mask>
+<g mask="url(#mask0_1856_14329)">
+<rect opacity="0.08" x="-5" y="24" width="24" height="24" rx="1.66667" stroke="white" stroke-width="5"/>
+<circle opacity="0.08" cx="34" cy="7" r="12" stroke="white" stroke-width="5"/>
+</g>
+<path d="M20.765 12.7023L20 13.5242L19.235 12.7023C17.1223 10.4326 13.6971 10.4326 11.5845 12.7023C9.47184 14.972 9.47184 18.6519 11.5845 20.9217L18.4699 28.3191C19.3149 29.227 20.685 29.227 21.5301 28.3191L28.4155 20.9217C30.5282 18.6519 30.5282 14.972 28.4155 12.7023C26.3029 10.4326 22.8777 10.4326 20.765 12.7023Z" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_1856_14329" x1="-20" y1="20" x2="20" y2="60" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF8411"/>
+<stop offset="1" stop-color="#FFA24B"/>
+</linearGradient>
+</defs>
+</svg>
